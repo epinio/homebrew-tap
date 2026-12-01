@@ -5,21 +5,21 @@
 class Epinio < Formula
   desc "CLI for Epinio, the Application Development Engine for Kubernetes"
   homepage "https://epinio.io/"
-  version "1.14.4-rc2"
+  version "1.14.4-rc3"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc2/epinio-darwin-x86_64"
-      sha256 "ee13cd541d4e82d1ae97eaa615fd0d97782502e943e10e89abd7eb2231477201"
+      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc3/epinio-darwin-x86_64"
+      sha256 "0b7babfc37b678b3bf41d2fd5db933f5899496dc21bd91362d112318094d52a8"
 
       def install
         bin.install "epinio-darwin-x86_64" => "epinio"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc2/epinio-darwin-arm64"
-      sha256 "2e9b16bfaf1057f3b592dd5cbab0d430c3fc276f39acfe0352ad3d36d5611da0"
+      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc3/epinio-darwin-arm64"
+      sha256 "479f86152fc89b76121fa9b10fd73d72644ff259884443bf678c9b38f1bcd118"
 
       def install
         bin.install "epinio-darwin-arm64" => "epinio"
@@ -29,16 +29,16 @@ class Epinio < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc2/epinio-linux-arm64"
-      sha256 "7fb385f8d95dd8af32efb51d9b2c03c22720ee6c9222ba6ceaa1ab39e51f76e1"
+      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc3/epinio-linux-arm64"
+      sha256 "b1ce98d1996e614ff7308328713ce23a0a452d401242fa0f896c22599f82ee25"
 
       def install
         bin.install "epinio-linux-arm64" => "epinio"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc2/epinio-linux-x86_64"
-      sha256 "1d021ffd3af9cee99e0e10f1a95dad3a36d27aea9a3ff11d92ea995ab7a32341"
+      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc3/epinio-linux-x86_64"
+      sha256 "c668233dd72e4b0bea3632a4def2be2c5836a6bf646f41c9d966c31ec556255f"
 
       def install
         bin.install "epinio-linux-x86_64" => "epinio"
