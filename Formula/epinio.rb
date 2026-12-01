@@ -5,13 +5,13 @@
 class Epinio < Formula
   desc "CLI for Epinio, the Application Development Engine for Kubernetes"
   homepage "https://epinio.io/"
-  version "1.14.4-rc3"
+  version "1.14.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/epinio/epinio/releases/download/v1.14.4-rc3/epinio-darwin-x86_64"
-      sha256 "0b7babfc37b678b3bf41d2fd5db933f5899496dc21bd91362d112318094d52a8"
+      url "https://github.com/epinio/epinio/archive/refs/tags/v1.14.4.tar.gz"
+      sha256 "0b6a5506c84077fd9fa39e812e171622a2273beea3af9d1b693cb4247646a1b6"
 
       def install
         bin.install "epinio-darwin-x86_64" => "epinio"
